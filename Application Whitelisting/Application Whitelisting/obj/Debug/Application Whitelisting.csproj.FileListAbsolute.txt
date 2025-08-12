@@ -1,0 +1,2 @@
+C:\Users\testing\Desktop\My Example Code\Application Whitelisting\Application Whitelisting\obj\Debug\Application Whitelisting.csproj.AssemblyReference.cache
+C:\Users\testing\Desktop\My Example Code\Application Whitelisting\Application Whitelisting\obj\Debug\Application Whitelisting.csproj.CoreCompileInputs.cache

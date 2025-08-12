@@ -1,0 +1,7 @@
+C:\Users\testing\Desktop\My Example Code\DLLInjection\DLLInjection\bin\x64\Release\DLLInjection.exe.config
+C:\Users\testing\Desktop\My Example Code\DLLInjection\DLLInjection\bin\x64\Release\DLLInjection.exe
+C:\Users\testing\Desktop\My Example Code\DLLInjection\DLLInjection\bin\x64\Release\DLLInjection.pdb
+C:\Users\testing\Desktop\My Example Code\DLLInjection\DLLInjection\obj\x64\Release\DLLInjection.csproj.AssemblyReference.cache
+C:\Users\testing\Desktop\My Example Code\DLLInjection\DLLInjection\obj\x64\Release\DLLInjection.csproj.CoreCompileInputs.cache
+C:\Users\testing\Desktop\My Example Code\DLLInjection\DLLInjection\obj\x64\Release\DLLInjection.exe
+C:\Users\testing\Desktop\My Example Code\DLLInjection\DLLInjection\obj\x64\Release\DLLInjection.pdb

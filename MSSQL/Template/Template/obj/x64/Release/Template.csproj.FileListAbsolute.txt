@@ -1,0 +1,7 @@
+C:\Users\testing\Desktop\My Example Code\MSSQL\Template\Template\bin\x64\Release\Template.exe.config
+C:\Users\testing\Desktop\My Example Code\MSSQL\Template\Template\bin\x64\Release\Template.exe
+C:\Users\testing\Desktop\My Example Code\MSSQL\Template\Template\bin\x64\Release\Template.pdb
+C:\Users\testing\Desktop\My Example Code\MSSQL\Template\Template\obj\x64\Release\Template.csproj.AssemblyReference.cache
+C:\Users\testing\Desktop\My Example Code\MSSQL\Template\Template\obj\x64\Release\Template.csproj.CoreCompileInputs.cache
+C:\Users\testing\Desktop\My Example Code\MSSQL\Template\Template\obj\x64\Release\Template.exe
+C:\Users\testing\Desktop\My Example Code\MSSQL\Template\Template\obj\x64\Release\Template.pdb

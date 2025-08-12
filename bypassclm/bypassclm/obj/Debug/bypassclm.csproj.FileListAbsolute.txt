@@ -1,0 +1,9 @@
+C:\Users\testing\Desktop\My Example Code\bypassclm\bypassclm\obj\Debug\bypassclm.csproj.AssemblyReference.cache
+C:\Users\testing\Desktop\My Example Code\bypassclm\bypassclm\obj\Debug\bypassclm.csproj.CoreCompileInputs.cache
+C:\Users\testing\Desktop\My Example Code\bypassclm\bypassclm\bin\Debug\bypassclm.exe.config
+C:\Users\testing\Desktop\My Example Code\bypassclm\bypassclm\bin\Debug\bypassclm.exe
+C:\Users\testing\Desktop\My Example Code\bypassclm\bypassclm\bin\Debug\bypassclm.pdb
+C:\Users\testing\Desktop\My Example Code\bypassclm\bypassclm\bin\Debug\System.Management.Automation.dll
+C:\Users\testing\Desktop\My Example Code\bypassclm\bypassclm\obj\Debug\bypassclm.csproj.Up2Date
+C:\Users\testing\Desktop\My Example Code\bypassclm\bypassclm\obj\Debug\bypassclm.exe
+C:\Users\testing\Desktop\My Example Code\bypassclm\bypassclm\obj\Debug\bypassclm.pdb

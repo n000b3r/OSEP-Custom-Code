@@ -1,0 +1,7 @@
+C:\Users\testing\Desktop\My Example Code\Minidump\Minidump\bin\x64\Release\Minidump.exe.config
+C:\Users\testing\Desktop\My Example Code\Minidump\Minidump\bin\x64\Release\Minidump.exe
+C:\Users\testing\Desktop\My Example Code\Minidump\Minidump\bin\x64\Release\Minidump.pdb
+C:\Users\testing\Desktop\My Example Code\Minidump\Minidump\obj\x64\Release\Minidump.csproj.AssemblyReference.cache
+C:\Users\testing\Desktop\My Example Code\Minidump\Minidump\obj\x64\Release\Minidump.csproj.CoreCompileInputs.cache
+C:\Users\testing\Desktop\My Example Code\Minidump\Minidump\obj\x64\Release\Minidump.exe
+C:\Users\testing\Desktop\My Example Code\Minidump\Minidump\obj\x64\Release\Minidump.pdb

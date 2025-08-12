@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\testing\\Desktop\\My Example Code\\Minidump\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{97CE85A3-96D8-462A-AC9A-57843F4E979B}|Minidump\\Minidump.csproj|c:\\users\\testing\\desktop\\my example code\\minidump\\minidump\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97CE85A3-96D8-462A-AC9A-57843F4E979B}|Minidump\\Minidump.csproj|solutionrelative:minidump\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\testing\\Desktop\\My Example Code\\Minidump\\Minidump\\Program.cs",
+              "RelativeDocumentMoniker": "Minidump\\Program.cs",
+              "ToolTip": "C:\\Users\\testing\\Desktop\\My Example Code\\Minidump\\Minidump\\Program.cs",
+              "RelativeToolTip": "Minidump\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-23T12:35:45.471Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

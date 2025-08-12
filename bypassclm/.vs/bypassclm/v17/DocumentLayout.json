@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\testing\\Desktop\\My Example Code\\bypassclm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA42D5F8-A115-4738-8645-E659C067455B}|bypassclm\\bypassclm.csproj|c:\\users\\testing\\desktop\\my example code\\bypassclm\\bypassclm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA42D5F8-A115-4738-8645-E659C067455B}|bypassclm\\bypassclm.csproj|solutionrelative:bypassclm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\testing\\Desktop\\My Example Code\\bypassclm\\bypassclm\\Program.cs",
+              "RelativeDocumentMoniker": "bypassclm\\Program.cs",
+              "ToolTip": "C:\\Users\\testing\\Desktop\\My Example Code\\bypassclm\\bypassclm\\Program.cs",
+              "RelativeToolTip": "bypassclm\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T08:10:40.897Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

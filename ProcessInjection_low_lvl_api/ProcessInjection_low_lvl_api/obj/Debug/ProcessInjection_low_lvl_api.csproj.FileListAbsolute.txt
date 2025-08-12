@@ -1,0 +1,7 @@
+C:\Users\testing\Desktop\My Example Code\ProcessInjection_low_lvl_api\ProcessInjection_low_lvl_api\obj\Debug\ProcessInjection_low_lvl_api.csproj.AssemblyReference.cache
+C:\Users\testing\Desktop\My Example Code\ProcessInjection_low_lvl_api\ProcessInjection_low_lvl_api\obj\Debug\ProcessInjection_low_lvl_api.csproj.CoreCompileInputs.cache
+C:\Users\testing\Desktop\My Example Code\ProcessInjection_low_lvl_api\ProcessInjection_low_lvl_api\bin\Debug\ProcessInjection_low_lvl_api.exe.config
+C:\Users\testing\Desktop\My Example Code\ProcessInjection_low_lvl_api\ProcessInjection_low_lvl_api\bin\Debug\ProcessInjection_low_lvl_api.exe
+C:\Users\testing\Desktop\My Example Code\ProcessInjection_low_lvl_api\ProcessInjection_low_lvl_api\bin\Debug\ProcessInjection_low_lvl_api.pdb
+C:\Users\testing\Desktop\My Example Code\ProcessInjection_low_lvl_api\ProcessInjection_low_lvl_api\obj\Debug\ProcessInjection_low_lvl_api.exe
+C:\Users\testing\Desktop\My Example Code\ProcessInjection_low_lvl_api\ProcessInjection_low_lvl_api\obj\Debug\ProcessInjection_low_lvl_api.pdb

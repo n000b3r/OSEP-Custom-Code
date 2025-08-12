@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "always_install_elevated_add_bill", "always_install_elevated_add_bill.vdproj", "{49296943-523C-47A7-B703-391632A7FE1A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Default = Debug|Default
+		Release|Default = Release|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{49296943-523C-47A7-B703-391632A7FE1A}.Debug|Default.ActiveCfg = Debug
+		{49296943-523C-47A7-B703-391632A7FE1A}.Debug|Default.Build.0 = Debug
+		{49296943-523C-47A7-B703-391632A7FE1A}.Release|Default.ActiveCfg = Release
+		{49296943-523C-47A7-B703-391632A7FE1A}.Release|Default.Build.0 = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

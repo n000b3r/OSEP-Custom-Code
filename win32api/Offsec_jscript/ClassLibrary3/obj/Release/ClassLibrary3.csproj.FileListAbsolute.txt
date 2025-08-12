@@ -1,0 +1,6 @@
+C:\Users\testing\Desktop\My Example Code\win32api\Offsec_jscript\ClassLibrary3\bin\Release\ClassLibrary3.dll
+C:\Users\testing\Desktop\My Example Code\win32api\Offsec_jscript\ClassLibrary3\bin\Release\ClassLibrary3.pdb
+C:\Users\testing\Desktop\My Example Code\win32api\Offsec_jscript\ClassLibrary3\obj\Release\ClassLibrary3.csproj.AssemblyReference.cache
+C:\Users\testing\Desktop\My Example Code\win32api\Offsec_jscript\ClassLibrary3\obj\Release\ClassLibrary3.csproj.CoreCompileInputs.cache
+C:\Users\testing\Desktop\My Example Code\win32api\Offsec_jscript\ClassLibrary3\obj\Release\ClassLibrary3.dll
+C:\Users\testing\Desktop\My Example Code\win32api\Offsec_jscript\ClassLibrary3\obj\Release\ClassLibrary3.pdb

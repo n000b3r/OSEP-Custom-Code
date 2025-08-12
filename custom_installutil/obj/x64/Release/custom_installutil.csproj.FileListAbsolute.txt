@@ -1,0 +1,17 @@
+C:\Users\testing\Desktop\My Example Code\custom_installutil\bin\x64\Release\custom_installutil.exe.config
+C:\Users\testing\Desktop\My Example Code\custom_installutil\bin\x64\Release\custom_installutil.exe
+C:\Users\testing\Desktop\My Example Code\custom_installutil\bin\x64\Release\custom_installutil.pdb
+C:\Users\testing\Desktop\My Example Code\custom_installutil\bin\x64\Release\Newtonsoft.Json.dll
+C:\Users\testing\Desktop\My Example Code\custom_installutil\bin\x64\Release\System.Diagnostics.EventLog.dll
+C:\Users\testing\Desktop\My Example Code\custom_installutil\bin\x64\Release\System.Diagnostics.PerformanceCounter.dll
+C:\Users\testing\Desktop\My Example Code\custom_installutil\bin\x64\Release\System.Management.Automation.dll
+C:\Users\testing\Desktop\My Example Code\custom_installutil\bin\x64\Release\System.Security.Principal.Windows.dll
+C:\Users\testing\Desktop\My Example Code\custom_installutil\bin\x64\Release\Newtonsoft.Json.xml
+C:\Users\testing\Desktop\My Example Code\custom_installutil\bin\x64\Release\System.Diagnostics.EventLog.xml
+C:\Users\testing\Desktop\My Example Code\custom_installutil\bin\x64\Release\System.Diagnostics.PerformanceCounter.xml
+C:\Users\testing\Desktop\My Example Code\custom_installutil\bin\x64\Release\System.Security.Principal.Windows.xml
+C:\Users\testing\Desktop\My Example Code\custom_installutil\obj\x64\Release\custom_installutil.csproj.AssemblyReference.cache
+C:\Users\testing\Desktop\My Example Code\custom_installutil\obj\x64\Release\custom_installutil.csproj.CoreCompileInputs.cache
+C:\Users\testing\Desktop\My Example Code\custom_installutil\obj\x64\Release\custom_i.736B95A4.Up2Date
+C:\Users\testing\Desktop\My Example Code\custom_installutil\obj\x64\Release\custom_installutil.exe
+C:\Users\testing\Desktop\My Example Code\custom_installutil\obj\x64\Release\custom_installutil.pdb

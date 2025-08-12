@@ -1,0 +1,6 @@
+C:\Users\testing\Desktop\My Example Code\MSSQL\custom_assembly\custom_assembly\bin\x64\Release\custom_assembly.dll
+C:\Users\testing\Desktop\My Example Code\MSSQL\custom_assembly\custom_assembly\bin\x64\Release\custom_assembly.pdb
+C:\Users\testing\Desktop\My Example Code\MSSQL\custom_assembly\custom_assembly\obj\x64\Release\custom_assembly.csproj.AssemblyReference.cache
+C:\Users\testing\Desktop\My Example Code\MSSQL\custom_assembly\custom_assembly\obj\x64\Release\custom_assembly.csproj.CoreCompileInputs.cache
+C:\Users\testing\Desktop\My Example Code\MSSQL\custom_assembly\custom_assembly\obj\x64\Release\custom_assembly.dll
+C:\Users\testing\Desktop\My Example Code\MSSQL\custom_assembly\custom_assembly\obj\x64\Release\custom_assembly.pdb

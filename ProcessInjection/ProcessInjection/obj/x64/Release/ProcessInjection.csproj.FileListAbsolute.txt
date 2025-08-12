@@ -1,0 +1,7 @@
+C:\Users\testing\Desktop\My Example Code\ProcessInjection\ProcessInjection\bin\x64\Release\ProcessInjection.exe.config
+C:\Users\testing\Desktop\My Example Code\ProcessInjection\ProcessInjection\bin\x64\Release\ProcessInjection.exe
+C:\Users\testing\Desktop\My Example Code\ProcessInjection\ProcessInjection\bin\x64\Release\ProcessInjection.pdb
+C:\Users\testing\Desktop\My Example Code\ProcessInjection\ProcessInjection\obj\x64\Release\ProcessInjection.csproj.AssemblyReference.cache
+C:\Users\testing\Desktop\My Example Code\ProcessInjection\ProcessInjection\obj\x64\Release\ProcessInjection.csproj.CoreCompileInputs.cache
+C:\Users\testing\Desktop\My Example Code\ProcessInjection\ProcessInjection\obj\x64\Release\ProcessInjection.exe
+C:\Users\testing\Desktop\My Example Code\ProcessInjection\ProcessInjection\obj\x64\Release\ProcessInjection.pdb

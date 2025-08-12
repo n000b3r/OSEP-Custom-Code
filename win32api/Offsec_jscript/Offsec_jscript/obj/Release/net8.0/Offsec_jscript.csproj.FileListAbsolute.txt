@@ -1,0 +1,14 @@
+C:\Users\testing\Desktop\My Example Code\win32api\Offsec_jscript\Offsec_jscript\bin\Release\net8.0\Offsec_jscript.exe
+C:\Users\testing\Desktop\My Example Code\win32api\Offsec_jscript\Offsec_jscript\bin\Release\net8.0\Offsec_jscript.deps.json
+C:\Users\testing\Desktop\My Example Code\win32api\Offsec_jscript\Offsec_jscript\bin\Release\net8.0\Offsec_jscript.runtimeconfig.json
+C:\Users\testing\Desktop\My Example Code\win32api\Offsec_jscript\Offsec_jscript\bin\Release\net8.0\Offsec_jscript.dll
+C:\Users\testing\Desktop\My Example Code\win32api\Offsec_jscript\Offsec_jscript\bin\Release\net8.0\Offsec_jscript.pdb
+C:\Users\testing\Desktop\My Example Code\win32api\Offsec_jscript\Offsec_jscript\obj\Release\net8.0\Offsec_jscript.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\testing\Desktop\My Example Code\win32api\Offsec_jscript\Offsec_jscript\obj\Release\net8.0\Offsec_jscript.AssemblyInfoInputs.cache
+C:\Users\testing\Desktop\My Example Code\win32api\Offsec_jscript\Offsec_jscript\obj\Release\net8.0\Offsec_jscript.AssemblyInfo.cs
+C:\Users\testing\Desktop\My Example Code\win32api\Offsec_jscript\Offsec_jscript\obj\Release\net8.0\Offsec_jscript.csproj.CoreCompileInputs.cache
+C:\Users\testing\Desktop\My Example Code\win32api\Offsec_jscript\Offsec_jscript\obj\Release\net8.0\Offsec_jscript.dll
+C:\Users\testing\Desktop\My Example Code\win32api\Offsec_jscript\Offsec_jscript\obj\Release\net8.0\refint\Offsec_jscript.dll
+C:\Users\testing\Desktop\My Example Code\win32api\Offsec_jscript\Offsec_jscript\obj\Release\net8.0\Offsec_jscript.pdb
+C:\Users\testing\Desktop\My Example Code\win32api\Offsec_jscript\Offsec_jscript\obj\Release\net8.0\Offsec_jscript.genruntimeconfig.cache
+C:\Users\testing\Desktop\My Example Code\win32api\Offsec_jscript\Offsec_jscript\obj\Release\net8.0\ref\Offsec_jscript.dll

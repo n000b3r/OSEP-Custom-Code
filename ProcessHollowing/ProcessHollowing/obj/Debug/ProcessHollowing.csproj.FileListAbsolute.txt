@@ -1,0 +1,7 @@
+C:\Users\testing\Desktop\My Example Code\ProcessHollowing\ProcessHollowing\bin\Debug\ProcessHollowing.exe.config
+C:\Users\testing\Desktop\My Example Code\ProcessHollowing\ProcessHollowing\bin\Debug\ProcessHollowing.exe
+C:\Users\testing\Desktop\My Example Code\ProcessHollowing\ProcessHollowing\bin\Debug\ProcessHollowing.pdb
+C:\Users\testing\Desktop\My Example Code\ProcessHollowing\ProcessHollowing\obj\Debug\ProcessHollowing.csproj.AssemblyReference.cache
+C:\Users\testing\Desktop\My Example Code\ProcessHollowing\ProcessHollowing\obj\Debug\ProcessHollowing.csproj.CoreCompileInputs.cache
+C:\Users\testing\Desktop\My Example Code\ProcessHollowing\ProcessHollowing\obj\Debug\ProcessHollowing.exe
+C:\Users\testing\Desktop\My Example Code\ProcessHollowing\ProcessHollowing\obj\Debug\ProcessHollowing.pdb

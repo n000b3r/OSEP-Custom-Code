@@ -1,0 +1,7 @@
+C:\Users\testing\Desktop\My Example Code\Shellcode Runner\Shellcode Runner\bin\x86\Release\Shellcode Runner.exe.config
+C:\Users\testing\Desktop\My Example Code\Shellcode Runner\Shellcode Runner\bin\x86\Release\Shellcode Runner.exe
+C:\Users\testing\Desktop\My Example Code\Shellcode Runner\Shellcode Runner\bin\x86\Release\Shellcode Runner.pdb
+C:\Users\testing\Desktop\My Example Code\Shellcode Runner\Shellcode Runner\obj\x86\Release\Shellcode Runner.csproj.AssemblyReference.cache
+C:\Users\testing\Desktop\My Example Code\Shellcode Runner\Shellcode Runner\obj\x86\Release\Shellcode Runner.csproj.CoreCompileInputs.cache
+C:\Users\testing\Desktop\My Example Code\Shellcode Runner\Shellcode Runner\obj\x86\Release\Shellcode Runner.exe
+C:\Users\testing\Desktop\My Example Code\Shellcode Runner\Shellcode Runner\obj\x86\Release\Shellcode Runner.pdb

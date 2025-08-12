@@ -1,0 +1,17 @@
+C:\Users\testing\Desktop\My Example Code\bypass_clm_rev_shell\ConsoleApp1\bin\x64\Release\Newtonsoft.Json.dll
+C:\Users\testing\Desktop\My Example Code\bypass_clm_rev_shell\ConsoleApp1\bin\x64\Release\System.Diagnostics.EventLog.dll
+C:\Users\testing\Desktop\My Example Code\bypass_clm_rev_shell\ConsoleApp1\bin\x64\Release\System.Diagnostics.PerformanceCounter.dll
+C:\Users\testing\Desktop\My Example Code\bypass_clm_rev_shell\ConsoleApp1\bin\x64\Release\System.Management.Automation.dll
+C:\Users\testing\Desktop\My Example Code\bypass_clm_rev_shell\ConsoleApp1\bin\x64\Release\System.Security.Principal.Windows.dll
+C:\Users\testing\Desktop\My Example Code\bypass_clm_rev_shell\ConsoleApp1\bin\x64\Release\Newtonsoft.Json.xml
+C:\Users\testing\Desktop\My Example Code\bypass_clm_rev_shell\ConsoleApp1\bin\x64\Release\System.Diagnostics.EventLog.xml
+C:\Users\testing\Desktop\My Example Code\bypass_clm_rev_shell\ConsoleApp1\bin\x64\Release\System.Diagnostics.PerformanceCounter.xml
+C:\Users\testing\Desktop\My Example Code\bypass_clm_rev_shell\ConsoleApp1\bin\x64\Release\System.Security.Principal.Windows.xml
+C:\Users\testing\Desktop\My Example Code\bypass_clm_rev_shell\ConsoleApp1\obj\x64\Release\bypass_clm_rev_shell.csproj.AssemblyReference.cache
+C:\Users\testing\Desktop\My Example Code\bypass_clm_rev_shell\ConsoleApp1\obj\x64\Release\bypass_clm_rev_shell.csproj.CoreCompileInputs.cache
+C:\Users\testing\Desktop\My Example Code\bypass_clm_rev_shell\ConsoleApp1\obj\x64\Release\bypass_c.C6EDBD37.Up2Date
+C:\Users\testing\Desktop\My Example Code\bypass_clm_rev_shell\ConsoleApp1\bin\x64\Release\bypass_clm_rev_shell.exe.config
+C:\Users\testing\Desktop\My Example Code\bypass_clm_rev_shell\ConsoleApp1\bin\x64\Release\bypass_clm_rev_shell.exe
+C:\Users\testing\Desktop\My Example Code\bypass_clm_rev_shell\ConsoleApp1\bin\x64\Release\bypass_clm_rev_shell.pdb
+C:\Users\testing\Desktop\My Example Code\bypass_clm_rev_shell\ConsoleApp1\obj\x64\Release\bypass_clm_rev_shell.exe
+C:\Users\testing\Desktop\My Example Code\bypass_clm_rev_shell\ConsoleApp1\obj\x64\Release\bypass_clm_rev_shell.pdb
